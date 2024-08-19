@@ -1,18 +1,15 @@
 ﻿using System;
 using UnityEngine;
 using GoogleMobileAds.Api;
-using UnityEngine.Scripting;
 
 public class Admobads : MonoBehaviour
 {
 
     //-------------------------------------------------------Original ad Units-----------------------------------------------------------//
 
-    readonly string Banner = "ca-app-pub-5723481384418532/9722052900";
-    readonly string Interstitial = "ca-app-pub-5723481384418532/8159535701";
-    readonly string Rewardvideo = "ca-app-pub-5723481384418532/5533372364";
-    readonly string Interstitialagain = "ca-app-pub-5723481384418532/6846454037";
-    readonly string Rewardvideoagain = "ca-app-pub-5723481384418532/3156644551";
+    readonly string Banner = "ca-app-pub-5723481384418532/5041376795";
+    readonly string Interstitial = "ca-app-pub-5723481384418532/7475968442";
+    readonly string Rewardvideo = "ca-app-pub-5723481384418532/7284396754";
 
 
     //-------------------------------------------------------Test Ad units----------------------------------------------------------------//
